@@ -30,3 +30,6 @@ Route::get('/loginadmin', [LoginAdminController::class, 'index']);
 
 Route::resource('/pengaduanku', UserPengaduankuController::class);
 Route::get('/profileuser', [UserPengaduankuController::class, 'index']);
+
+//Authentication Admin
+Route::post('/authadmin', [LoginAdminController::class, 'authadmin']);

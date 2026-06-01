@@ -16,10 +16,16 @@ class DatabaseSeeder extends Seeder
     public function run(): void
     {
         // User::factory(10)->create();
-
-        User::factory()->create([
-            'name' => 'Test User',
-            'email' => 'test@example.com',
-        ]);
+        $dataNewAdmin = [
+            'nik' => '123456',
+            'name' =>'Syahrini',
+            'jeniskelamin' => 'Perempuan',
+            'alamat' => 'Jl. Langensari',
+            'notelepon' => '0987654032110',
+            'role' => 'Admin',
+            'Email' => 'syahrini@gmail.com',
+            'Password' => bcrypt('123456')
+        ];
+        User::create($dataNewAdmin);
     }
 }
