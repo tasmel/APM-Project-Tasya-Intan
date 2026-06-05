@@ -82,7 +82,7 @@
                                         <tbody>
                                             <tr>
                                                 <td>1</td>
-                                                <td>12-12-2022</td>
+                                                <td>05-06-2026</td>
                                                 <td>Limbah Pabrik ABCD</td>
                                                 <td>Pencemaran</td>
                                                 <td><button class="btn btn-primary btn-xs">

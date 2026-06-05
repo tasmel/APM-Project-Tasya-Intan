@@ -27,7 +27,7 @@
                                         <tr>
                                             <td>1</td>
                                             <td>3207172222000000</td>
-                                            <td>Lukman</td>
+                                            <td>Dewi</td>
                                             <td>Admin</td>
                                             <td>
                                                 <a href="/pegawai/1/edit" class="btn btn-warning btn-xs"
@@ -39,7 +39,7 @@
                                         <tr>
                                             <td>2</td>
                                             <td>3207172222000000</td>
-                                            <td>Fery</td>
+                                            <td>Nania</td>
                                             <td>Petugas</td>
                                             <td>
                                                 <a href="/pegawai" class="btn btn-warning btn-xs"
@@ -51,7 +51,7 @@
                                         <tr>
                                             <td>3</td>
                                             <td>3207172222000000</td>
-                                            <td>Samsu</td>
+                                            <td>Silvi</td>
                                             <td>Admin</td>
                                             <td>
                                                 <a href="/pegawai" class="btn btn-warning btn-xs"

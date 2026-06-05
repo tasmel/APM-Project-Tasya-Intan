@@ -14,8 +14,7 @@
                                         <p class="text-muted text-sm"><b>Jenis Kelamin : </b> Perempuan </p>
                                         <ul class="ml-4 mb-0 fa-ul text-muted">
                                             <li class="small"><span class="fa-li"><i
-                                                        class="fas fa-lg fa-building"></i></span> Alamat : Dusun
-                                                Pakidulan Desa Pakulonan Kabupaten Bandung </li>
+                                                        class="fas fa-lg fa-building"></i></span> Alamat : Dusun dimana Desa hatiku senang Kabupaten bebas </li>
                                             <li class="small"><span class="fa-li"><i
                                                         class="fas fa-lg fa-phone"></i></span> Phone : +628212345678
                                             </li>
@@ -28,7 +27,7 @@
                                         </ul>
                                     </div>
                                     <div class="col-5 text-center">
-                                        <img src="/dist/img/user1-128x128.jpg" alt="" class="img-circle img-fluid">
+                                        <img src="/dist/img/avatar2.png" alt="" class="img-circle img-fluid">
                                     </div>
                                 </div>
                             </div>
